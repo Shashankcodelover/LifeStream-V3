@@ -25,6 +25,8 @@ jobs:
         run: npm ci || npm install
       - name: Check server syntax
         run: node --check src/server.js
+      - name: Run backend unit and HTTP API tests
+        run: npm test
 
   frontend-build:
     runs-on: ubuntu-latest

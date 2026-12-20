@@ -5,7 +5,9 @@ const fs = require('fs');
 const path = require('path');
 
 const IS_VERCEL = process.env.VERCEL === '1';
-const DB_PATH = IS_VERCEL ? path.join('/tmp', 'db.json') : path.join(__dirname, '../../db.json');
+const DB_PATH =
+  process.env.LIFESTREAM_DB_PATH ||
+  (IS_VERCEL ? path.join('/tmp', 'db.json') : path.join(__dirname, '../../db.json'));
 
 const INITIAL_DATA = {
   hospitals: [
