@@ -1,4 +1,9 @@
-# LifeStream V3.1 — Emergency Blood Dispatch & Logistics Network
+﻿# LifeStream V3.1 — Emergency Blood Dispatch & Logistics Network
+
+[![CI](https://github.com/Shashankcodelover/LifeStream-V3/actions/workflows/ci.yml/badge.svg)](https://github.com/Shashankcodelover/LifeStream-V3/actions)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/Shashankcodelover/LifeStream-V3)](https://github.com/Shashankcodelover/LifeStream-V3/releases)
+
 
 LifeStream V3.1 is an autonomous emergency blood matching and cold-chain logistics platform connecting regional trauma centers with compatible donors and drone transport.
 
@@ -47,4 +52,5 @@ npm run build      # Outputs to frontend/dist
 - `GET /health` — Service health check endpoint.
 
 <!-- QA visual polish applied -->
+
 
